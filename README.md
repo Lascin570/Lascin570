@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sup, I'm Lascin570 🧠
 
-<!--
-**Lascin570/Lascin570** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · learning Russian & Polish
 
-Here are some ideas to get you started:
+> Hello world! Getting better at Go | Kotlin | thrifting 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a web developer. Curiosity-driven developer. Based in Tartu Estonia.
+
+**What do you work with?**
+`Python, Go & Rust` · `Lua` · `TypeScript & Next.js` · `Bash` · `SQL & PostgreSQL`.
+
+_Always happy to talk shop._
